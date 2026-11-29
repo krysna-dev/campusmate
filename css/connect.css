@@ -1,0 +1,252 @@
+.resources-header {
+background-color: #1b4275;
+  color: white;
+  padding: 2.5rem 1rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+} 
+
+/* ===== CONNECT PAGE STYLES ===== */
+.connect-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero Section */
+.connect-hero {
+    background: linear-gradient(rgba(4, 41, 90, 0.9), rgba(4, 41, 90, 0.9));
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* College Sections */
+.college-section {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.college-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.college-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.college-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.college-header h2 {
+    color: #04295a;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.view-all {
+    color: #04295a;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.view-all:hover {
+    color: #2980b9;
+}
+
+.view-all i {
+    margin-left: 5px;
+    font-size: 0.8rem;
+}
+
+/* Profiles Grid */
+.profiles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.profile-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 1.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0.1,0.1,0.1,0.1);
+}
+
+.profile-img-container {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #075284;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-content {
+    flex-grow: 1;
+}
+
+.profile-content h3 {
+    color: #04295a;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.program {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.rating {
+    color: #f39c12;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.bio {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.message-btn, .profile-btn {
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.2s;
+    text-align: center;
+    flex: 1;
+}
+
+.message-btn {
+    background: #04295a;
+    color: white;
+    border: 1px solid #04295a;
+}
+
+.message-btn:hover {
+    background: #2980b9;
+}
+
+.profile-btn {
+    background: white;
+    color: #04295a;
+    border: 1px solid #04295a;
+}
+
+.profile-btn:hover {
+    background: #f1f8fe;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .connect-hero {
+        padding: 60px 20px;
+    }
+    
+    .profiles-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .college-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .view-all {
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .profile-actions {
+        flex-direction: column;
+    }
+    
+    .message-btn, .profile-btn {
+        width: 100%;
+    }
+    
+    .college-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .college-logo {
+        width: 30px;
+        height: 30px;
+    }
+}

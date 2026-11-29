@@ -1,0 +1,325 @@
+/* About Page Styles */
+.about-hero {
+    background: linear-gradient(rgba(4, 41, 90, 0.9), rgba(4, 41, 90, 0.9));
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Mission Section */
+.mission-section,
+.features-section,
+.story-section,
+.team-section,
+.about-cta {
+    padding: 80px 0;
+}
+
+.mission-section,
+.story-section,
+.about-cta {
+    background: white;
+}
+
+.features-section,
+.team-section {
+    background: #f8f9fa;
+}
+
+.mission-content,
+.story-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.mission-text h2,
+.story-text h2,
+.features-section h2,
+.team-section h2,
+.about-cta h2 {
+    color: #04295a;
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.mission-text p,
+.story-text p,
+.about-cta p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.mission-image img,
+.story-image img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Features Section */
+.features-section h2,
+.team-section h2 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    background: #3498db;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.feature-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.feature-card h3 {
+    color: #04295a;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.6;
+    flex-grow: 1;
+    margin: 0;
+}
+
+/* Team Section */
+.team-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centers cards regardless of how many there are */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.team-member {
+    flex: 1 1 250px;   /* Allows cards to grow/shrink nicely */
+    max-width: 280px;
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-align: center;
+}
+
+.member-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 4px solid #3498db;
+}
+
+.member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-member h3 {
+    color: #04295a;
+    margin-bottom: 8px;
+    font-size: 1.3rem;
+}
+
+.role {
+    color: #3498db;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* CTA Section */
+.about-cta {
+    text-align: center;
+}
+
+.about-cta p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-btn {
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.cta-btn.primary {
+    background: #3498db;
+    color: white;
+}
+
+.cta-btn.primary:hover {
+    background: #2980b9;
+    transform: translateY(-3px);
+}
+
+.cta-btn.secondary {
+    background: white;
+    color: #3498db;
+    border: 2px solid #3498db;
+}
+
+.cta-btn.secondary:hover {
+    background: #f8f9fa;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .features-grid,
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .mission-content,
+    .story-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.3rem;
+    }
+    
+    .features-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-btn {
+        width: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero {
+        min-height: 60vh;
+        padding: 60px 20px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+    
+    .feature-card {
+        padding: 30px 20px;
+    }
+    
+    .team-member {
+        padding: 25px 20px;
+    }
+    
+    .mission-section,
+    .features-section,
+    .story-section,
+    .team-section,
+    .about-cta {
+        padding: 60px 0;
+    }
+}

@@ -1,0 +1,130 @@
+/* Professional Color Scheme */
+:root {
+  --primary: #1b4275;
+  --secondary: #3498db;
+  --accent: #e74c3c;
+  --card-min-height: 280px; /* Added fixed min height */
+}
+
+.resources-header {
+  background: var(--primary);
+  color: white;
+  padding: 2.5rem 1rem;
+  margin-bottom: 2rem;
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 0 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.resource-card {
+  position: relative;
+  background: white;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-top: 4px solid var(--secondary);
+  min-height: var(--card-min-height);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Key fix for button alignment */
+.resource-card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.subject-badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: var(--accent);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.resource-icon {
+  font-size: 2.5rem;
+  color: #1a4b8c;
+  margin: 10px 0;
+}
+
+.resource-card h3 {
+  color: var(--primary);
+  margin: 10px 0 5px;
+  font-size: 1.3rem;
+  flex-grow: 1;
+}
+
+.resource-card p {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Button container for perfect alignment */
+.button-container {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.access-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #1a4b8c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.access-btn:hover {
+  background: #2980b9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+}
