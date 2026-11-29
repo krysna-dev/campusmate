@@ -148,19 +148,5 @@ The broader CampusMate design establishes strict integrity safeguards:
 
 ---
 
-## How to Run Locally
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/CampusMate.git
-   ```
-2. Navigate to the frontend root:
-   ```text
-   CampusMate_PR/CampusMate/assets/
-   ```
-3. Open **`index.html`** directly in your web browser, or open the `assets/` folder in **VS Code** and launch it using the **Live Server** extension.
-
----
-
 ## Author / Contributors
 - **Krishna Bala Shrestha** — *Frontend Development & UI Design* *
