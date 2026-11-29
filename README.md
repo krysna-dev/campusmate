@@ -149,4 +149,6 @@ The broader CampusMate design establishes strict integrity safeguards:
 ---
 
 ## Author / Contributors
-- **Krishna Bala Shrestha** — *Frontend Development & UI Design* *
+- **Krishna Bala Shrestha** — Frontend Development & UI Design
+- **Aakriti Bohara** — Frontend Development & Content (https://github.com/aakritib3012)
+- 
