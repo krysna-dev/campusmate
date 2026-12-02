@@ -6,7 +6,7 @@ CampusMate is a student-to-student guidance and information platform designed to
 
 > **Repository Status:** This repository contains the **static frontend prototype** built as a college assignment using **HTML5, CSS3, and Vanilla JavaScript**. No backend server or database is connected in this version—all data, authentication screens, and interactions are frontend-only.
 
----
+----
 
 ## Table of Contents
 1. [The Problem & Solution](#the-problem--solution)
