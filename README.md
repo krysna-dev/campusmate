@@ -1,4 +1,4 @@
-# CampusMate
+## CampusMate
 
 **Real college insights from real students.**
 
