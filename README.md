@@ -104,7 +104,7 @@ CampusMate_PR/
 
 ---
 
-## Full Product Concept (8 Core Services)
+### Full Product Concept (8 Core Services)
 
 Beyond the static frontend assignment, the complete CampusMate product blueprint is structured around eight connected services:
 
