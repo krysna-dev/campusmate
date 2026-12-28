@@ -8,7 +8,7 @@ CampusMate is a student-to-student guidance and information platform designed to
 
 ----
 
-## Table of Contents
+### Table of Contents
 1. [The Problem & Solution](#the-problem--solution)
 2. [What Is Built in This Frontend](#what-is-built-in-this-frontend)
 3. [Project Folder Structure](#project-folder-structure)
