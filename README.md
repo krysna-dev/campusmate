@@ -23,7 +23,7 @@ CampusMate is a student-to-student guidance and information platform designed to
 
 ## The Problem & Solution
 
-## The Problem
+### The Problem
 Students choosing a college or course often struggle with:
 - **Lack of authentic information:** Official brochures and websites rarely capture the complete day-to-day student experience.
 - **Decision-making uncertainty:** Difficulty comparing colleges, courses, and academic paths.
